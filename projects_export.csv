@@ -1,0 +1,2 @@
+ProjectID,Title,Trainer,Technologies,StartDate,EndDate,DeliveryMode,Participants,Status,Deliverables,Milestones,Risks,Remarks
+1,"Advanced Java Programming","Dr. Smith","Design Patterns;Java;JDBC;Multithreading",2024-02-01,2024-04-30,HYBRID,30,COMPLETED,"Weekly assignments;Final project;Code review","Week 6: Mid-term exam;Week 12: Project presentation","Internet connectivity;Software compatibility","Advanced level training for experienced developers"
